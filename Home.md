@@ -18,6 +18,4 @@ Facebook Page : https://www.facebook.com/Prajapatirdanapublication
 
 Instergram Account : https://instagram.com/prajapatirdanapublication?igshid=8jbk0fbdoz12
 
-Google Search link : https://www.google.com/search?ie=UTF-8&client=ms-android-samsung&source=android-browser&q=Prajapatir+Dana+Magazine#ip=1
-
 Email : prajapatirdana230102@gmail.com
